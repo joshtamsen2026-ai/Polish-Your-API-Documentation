@@ -1,0 +1,2 @@
+# app/ is provided by the course and must not be modified, so only lint the tests.
+extend-exclude = ["app"]
